@@ -235,3 +235,4 @@ __pycache__/
 
 # Данные
 data/interim/
+/artifacts/
